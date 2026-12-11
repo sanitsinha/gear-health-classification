@@ -55,7 +55,6 @@ gear-health-classification/
 ├── gear-health-classification.ipynb
 ├── README.md
 ├── requirements.txt
-└── .gitignore
 ```
 
 ## Environment and dependencies
